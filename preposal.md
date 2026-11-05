@@ -2,12 +2,13 @@
 
 ## What idea(s) do you have for your final project?
 
-TODO
+Pong video game
 
 ## If you plan to collaborate with one or two classmates, what are their names?
 
-TODO
+Brooklyn Santana Leigh
+
 
 ## Do you have any questions of your own?
 
-TODO
+N/A
